@@ -2,3 +2,4 @@ Command variables allow you do insert dynamic info into your commands without th
 
 * [Sender](https://github.com/SilicDev/GodotTwitchChatBot/wiki/Sender)
 * [ToUser](https://github.com/SilicDev/GodotTwitchChatBot/wiki/ToUser)
+* [Channel](https://github.com/SilicDev/GodotTwitchChatBot/wiki/Channel)
