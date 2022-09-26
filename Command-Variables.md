@@ -1,0 +1,1 @@
+Command variables allow you do insert dynamic info into your commands without the need of adding custom-scripted commands. Some of these might require additional config settings to be setup first.
